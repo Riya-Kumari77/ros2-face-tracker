@@ -1,0 +1,3 @@
+[console_scripts]
+camera_publisher = face_detector.camera_publisher:main
+face_tracker = face_detector.face_tracker:main

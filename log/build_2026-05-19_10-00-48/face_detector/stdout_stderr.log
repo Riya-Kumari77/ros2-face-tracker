@@ -1,0 +1,16 @@
+running develop
+running egg_info
+creating face_detector.egg-info
+writing face_detector.egg-info/PKG-INFO
+writing dependency_links to face_detector.egg-info/dependency_links.txt
+writing entry points to face_detector.egg-info/entry_points.txt
+writing requirements to face_detector.egg-info/requires.txt
+writing top-level names to face_detector.egg-info/top_level.txt
+writing manifest file 'face_detector.egg-info/SOURCES.txt'
+reading manifest file 'face_detector.egg-info/SOURCES.txt'
+writing manifest file 'face_detector.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/riya_kumari/face_ws/install/face_detector/lib/python3.12/site-packages/face-detector.egg-link (link to .)
+Installing face_tracker script to /home/riya_kumari/face_ws/install/face_detector/lib/face_detector
+
+Installed /home/riya_kumari/face_ws/build/face_detector
